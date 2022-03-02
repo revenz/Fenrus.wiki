@@ -27,7 +27,10 @@ The documentation for this can be found [here](https://www.home-assistant.io/doc
 * You can grab something simple like the temperature of your house
 {{ states.sensor.home_realfeel_temperature.state }}
 
-* You are able to mix in strings with your request such as
+
+***
+
+You are able to mix in strings with your request such as
 
 Paulus is at {{ states('device_tracker.paulus') }}
 
