@@ -1,4 +1,3 @@
-## How it works
 The home assistant smart app uses the home assistant template API shown [here](https://developers.home-assistant.io/docs/api/rest/) under POST /api/template
 
 
@@ -18,7 +17,6 @@ resulting in that same 'Lights ON' appearing on home screen
 The stat template is what is sent to your home assistant in order to retrieve a set piece of information 
 
 
-***
 
 ## How to use it
 Fenrus takes care of the API request itself you just need to provide it with your 'Template' in the template param inputs. This is the 'code' that home assistant runs to grab your data.
