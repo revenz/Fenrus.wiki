@@ -1,6 +1,7 @@
 ## How it works
 The home assistant smart app uses the home assistant template API shown [here](https://developers.home-assistant.io/docs/api/rest/) under POST /api/template
 
+
 ## How to get your apikey (Long Lived Access Token)
 1. Open HA,
 2. click on your profile in bottom left, 
@@ -15,6 +16,9 @@ resulting in that same 'Lights ON' appearing on home screen
 ![image](https://user-images.githubusercontent.com/77850077/156467727-17df54a7-e9bd-4580-b3ba-a5fcc6b89201.png)
 
 The stat template is what is sent to your home assistant in order to retrieve a set piece of information 
+
+
+***
 
 ## How to use it
 Fenrus takes care of the API request itself you just need to provide it with your 'Template' in the template param inputs. This is the 'code' that home assistant runs to grab your data.
@@ -36,5 +40,6 @@ Returns a count of all windows that are open (on)
 You can also combine multiple entries such as 
 Count all switches AND all lights which are on
 {{ ((states.light | list) + (states.switch | list)) | selectattr('state','equalto','on') | list | count }}
+
 
 
