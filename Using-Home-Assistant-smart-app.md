@@ -1,7 +1,5 @@
 ## How it works
 The home assistant smart app uses the home assistant template API shown [here](https://developers.home-assistant.io/docs/api/rest/) under POST /api/template
-![image](https://user-images.githubusercontent.com/77850077/156465934-fc6209d0-754c-4647-99aa-e72a20884f37.png)
-
 
 ## How to get your apikey (Long Lived Access Token)
 Open HA,
