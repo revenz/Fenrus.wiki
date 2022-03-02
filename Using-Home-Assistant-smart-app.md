@@ -33,15 +33,23 @@ Paulus is at {{ states('device_tracker.paulus') }}
 
 could return 'Paulus is at work!' (or whatever the value is of device_tracker.paulus at that time)
 
-* Returns a count of all switches that are on
+***
+
+Returns a count of all switches that are on
 
 {{ states.switch | selectattr('state','equalto','on') | list | count }}
 
-* Returns a count of all windows that are open (on)
+
+***
+
+Returns a count of all windows that are open (on)
 
 {{ states.window | selectattr('state','equalto','on') | list | count }}
 
-* You can also combine multiple entries such as 
+
+***
+
+You can also combine multiple entries such as 
 
 Count all switches AND all lights which are on
 
