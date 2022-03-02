@@ -28,17 +28,23 @@ The documentation for this can be found [here](https://www.home-assistant.io/doc
 {{ states.sensor.home_realfeel_temperature.state }}
 
 * You are able to mix in strings with your request such as
+
 Paulus is at {{ states('device_tracker.paulus') }}
+
 could return 'Paulus is at work!' (or whatever the value is of device_tracker.paulus at that time)
 
 * Returns a count of all switches that are on
+
 {{ states.switch | selectattr('state','equalto','on') | list | count }}
 
 * Returns a count of all windows that are open (on)
+
 {{ states.window | selectattr('state','equalto','on') | list | count }}
 
 * You can also combine multiple entries such as 
+
 Count all switches AND all lights which are on
+
 {{ ((states.light | list) + (states.switch | list)) | selectattr('state','equalto','on') | list | count }}
 
 
