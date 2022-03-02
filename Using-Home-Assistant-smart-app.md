@@ -13,8 +13,8 @@ The title is what will be shown on the UI page such as
 ![image](https://user-images.githubusercontent.com/77850077/156467624-f85406b3-74f2-4495-87ac-647ae76ac72a.png)
 
 resulting in that same 'Lights ON' appearing on home screen
-![image](https://user-images.githubusercontent.com/77850077/156467727-17df54a7-e9bd-4580-b3ba-a5fcc6b89201.png)
 
+![image](https://user-images.githubusercontent.com/77850077/156467727-17df54a7-e9bd-4580-b3ba-a5fcc6b89201.png)
 The stat template is what is sent to your home assistant in order to retrieve a set piece of information 
 
 
