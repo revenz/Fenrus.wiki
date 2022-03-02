@@ -2,10 +2,10 @@
 The home assistant smart app uses the home assistant template API shown [here](https://developers.home-assistant.io/docs/api/rest/) under POST /api/template
 
 ## How to get your apikey (Long Lived Access Token)
-Open HA,
-click on your profile in bottom left, 
-Scroll the bottom until you see "Long-Lived Access Tokens", 
-then select create new token and copy this into fenrus
+1. Open HA,
+2. click on your profile in bottom left, 
+3. Scroll the bottom until you see "Long-Lived Access Tokens", 
+4. then select create new token and copy this into fenrus
 
 ## What are the properties 
 You have 2 sets of 2 properties, the stat title and the stat template
