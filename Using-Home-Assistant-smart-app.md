@@ -15,6 +15,7 @@ The title is what will be shown on the UI page such as
 resulting in that same 'Lights ON' appearing on home screen
 
 ![image](https://user-images.githubusercontent.com/77850077/156467727-17df54a7-e9bd-4580-b3ba-a5fcc6b89201.png)
+
 The stat template is what is sent to your home assistant in order to retrieve a set piece of information 
 
 
@@ -24,20 +25,26 @@ Fenrus takes care of the API request itself you just need to provide it with you
 The documentation for this can be found [here](https://www.home-assistant.io/docs/configuration/templating) however it can be quite complex so here are some examples below, Keep note that all pieces of 'code' are surrounded by {{ }} 
 
 You can grab something simple like the temperature of your house
+
 {{ states.sensor.home_realfeel_temperature.state }}
 
 You are able to mix in strings with your request such as
+
 Paulus is at {{ states('device_tracker.paulus') }}
+
 could return 'Paulus is at work!' (or whatever the value is of device_tracker.paulus at that time)
 
 Returns a count of all switches that are on
+
 {{ states.switch | selectattr('state','equalto','on') | list | count }}
 
 Returns a count of all windows that are open (on)
+
 {{ states.window | selectattr('state','equalto','on') | list | count }}
 
 You can also combine multiple entries such as 
 Count all switches AND all lights which are on
+
 {{ ((states.light | list) + (states.switch | list)) | selectattr('state','equalto','on') | list | count }}
 
 
