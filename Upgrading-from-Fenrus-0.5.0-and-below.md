@@ -1,3 +1,6 @@
+Note: the .NET version is currently in beta, its version is 0.9.0.   It will soon replace the main Docker tag and be released as version 1.0.0.   For the time being, to use this version you need to use the docker tag ":dotnet"
+
+
 Fenrus was rewritten in .NET from the ground up.
 
 The original version of Fenrus was written in NodeJS.
