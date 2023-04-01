@@ -1,13 +1,20 @@
 Note: the .NET version is currently in beta, its version is 0.9.0.   It will soon replace the main Docker tag and be released as version 1.0.0.   For the time being, to use this version you need to use the docker tag ":dotnet"
 
----
-
+--- 
 
 Fenrus was rewritten in .NET from the ground up.
 
 The original version of Fenrus was written in NodeJS.
 
 Due to this change, its not a simple in place upgrade from the previous version, and requires manual steps.
+
+--- 
+
+First you must make sure you are on the ":preview" tag of the docker image.  This added the ability to export your configuration to a single json file.  Without this, you cannot upgrade and would have to reconfigure everything manually.
+
+To get this tag, modify your docker container to use "revenz/fenrus:preview" instead of "revenz/fenrus".  This will pull the last node version of the application which is 0.5.0 preview.
+
+---
 
 ## 1. Export Configuration
 First, export your configuration from your older version of Fenrus.  
