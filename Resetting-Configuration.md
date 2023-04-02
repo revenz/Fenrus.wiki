@@ -8,7 +8,7 @@ This will delete the "System Settings" but leave all users, system search engine
 ## Docker
 Connect a terminal to the docker container, then run
 ```
-reset.sh
+./reset.sh
 ```
 
 ## Linux
@@ -19,5 +19,5 @@ chmod +x reset.sh
 ```
 Run the reset script
 ```
-reset.sh
+./reset.sh
 ``` 
