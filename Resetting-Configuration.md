@@ -1,4 +1,7 @@
-If for some reason you need to reset your configuration, or switch authentication strategies (e.g. switching to OpenID Connect), you can run reset.sh
+If you need to reset your configuration, for example
+- To re-run the initial configuration to reconfigure an administrator account
+- Or to switch from local username/password to an single sign on with OpenID Connect
+You can run reset.sh
 
 This will delete the "System Settings" but leave all users, system search engines, system groups.  
 
