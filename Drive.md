@@ -25,8 +25,6 @@ These notes are available to all registered users and can be managed by any user
 
 ![image](https://user-images.githubusercontent.com/958400/230755402-3822ce15-17c8-4047-81a2-ca53ccb6acb8.png)
 
-![image](https://user-images.githubusercontent.com/958400/230755406-65bbb8d9-d427-4b51-a77b-babfa0e4edfe.png)
-
 ![image](https://user-images.githubusercontent.com/958400/230755424-37331c71-423e-499f-a012-4dfc6605b62c.png)
 
 
