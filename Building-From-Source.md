@@ -9,7 +9,9 @@ You can use the `docker.sh` file to build the docker container, this will be Fen
 You need dotnet 7 SDK installed first
 
 Then run 
+
 `
 dotnet publish -c Release -o /build /app/Fenrus.csproj
 `
+
 -o Is the output path to build it to.   
