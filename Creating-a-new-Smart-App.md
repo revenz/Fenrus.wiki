@@ -11,4 +11,4 @@ At minimum you should have 3 files:
 ## code.js
 You'll create a new class for your app here. At minimum you must have a "status" method. This method is what is called by Fenrus to pull new data into the dashboard display.
 
-You can optionally choose to include a test method which will be used to determine if the app's connection is successful. The expectation is to return true if everything is working, otherwise false or an error message.
+You can optionally choose to include a "test" method which will be used to determine if the app's connection is successful. The expectation is to return true if everything is working, otherwise false or an error message.
