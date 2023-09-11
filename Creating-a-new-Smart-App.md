@@ -13,3 +13,9 @@ At minimum you should have 3 files:
 You'll create a new class for your app here. At minimum you must have a "status" method. This method is what is called by Fenrus to pull new data into the dashboard display.
 
 You can optionally choose to include a "test" method which will be used to determine if the app's connection is successful. The expectation is to return true if everything is working, otherwise false or an error message.
+
+### Test Method
+This method will need to return either a true for a successful test or a false for an unsuccessful test.
+If the test has failed, you can pass a string value into args.log() and that will be returned on the toast notification with a message that the test has failed.
+
+Some tests that you can do include a request for a small amount of data, testing to see if you can successfully request an authentication token, or just that you get a 200 response from an endpoint.
