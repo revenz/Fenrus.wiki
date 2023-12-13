@@ -1,4 +1,5 @@
-Note: the .NET version is currently in beta, its version is 0.9.0.   It will soon replace the main Docker tag and be released as version 1.0.0.   For the time being, to use this version you need to use the docker tag ":dotnet"
+At this point, if you haven't upgraded to version 1.0 or above (23.08 is latest at time of writing).  These instructions may or may not work anymore.   And you may have to manually migrate your configuration.
+
 
 --- 
 
